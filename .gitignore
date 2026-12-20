@@ -1,0 +1,9 @@
+# local ignores - cobalt-tim
+.env
+data/
+.vscode/
+.cache/
+.pytest_cache/
+*.swp
+tmp/
+dist/
